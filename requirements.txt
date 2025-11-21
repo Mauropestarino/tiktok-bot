@@ -1,0 +1,40 @@
+# ============================================================================
+# TikTok ViewBot - Dependencies
+# ============================================================================
+
+# HTTP Requests
+requests>=2.31.0
+httpx>=0.25.0
+urllib3>=2.0.0
+
+# Async Support
+aiohttp>=3.9.0
+asyncio>=3.4.3
+
+# Cryptography & Security
+cryptography>=41.0.0
+pyopenssl>=23.3.0
+pycryptodome>=3.19.0
+
+# Headers & Signatures (X-Gorgon, X-Khronos)
+# Nota: hashlib es built-in en Python, no necesita instalación
+# Puede requerir implementación custom o librería específica para X-Gorgon
+
+# Proxy Support
+requests[socks]
+pysocks>=1.7.1
+
+# Terminal Colors & UI
+colorama>=0.4.6
+
+# JSON & Data
+ujson>=5.8.0
+
+# Random & Fake Data
+faker>=20.0.0
+
+# Network Analysis (opcional para debugging)
+mitmproxy>=10.1.0
+
+# Utils
+python-dotenv>=1.0.0

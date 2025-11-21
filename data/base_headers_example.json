@@ -1,0 +1,20 @@
+{
+  "_comment": "Headers de ejemplo basados en TikTok Android v29.x",
+  "_warning": "Estos son headers de EJEMPLO. Para producción, captura headers reales.",
+  "_instructions": "Para mejores resultados, usa mitmproxy con emulador Android",
+
+  "sdk-version": "2",
+  "x-ss-stub": "4F8B2E3A9C1D5E7F8A9B0C1D2E3F4A5B",
+  "accept-encoding": "gzip, deflate",
+  "passport-sdk-version": "19",
+  "x-tt-token": "00d8f9e7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5",
+  "x-vc-bdturing-sdk-version": "2.2.1.i18n",
+  "x-ss-req-ticket": "DYNAMIC",
+  "content-type": "application/x-www-form-urlencoded; charset=UTF-8",
+  "x-tt-dm-status": "login=0;ct=1;rt=1",
+  "host": "api16-normal-c-useast1a.tiktokv.com",
+  "connection": "Keep-Alive",
+  "user-agent": "com.zhiliaoapp.musically/29.5.4 (Linux; U; Android 11; es_MX; Pixel 5; Build/RQ3A.210805.001.A1; Cronet/TTNetVersion:b4a67da8 2021-01-14 QuicVersion:47946705 2020-12-14)",
+  "x-gorgon": "DYNAMIC_GENERATED",
+  "x-khronos": "DYNAMIC_GENERATED"
+}

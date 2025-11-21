@@ -1,0 +1,33 @@
+# ============================================================================
+# Archivo de Proxies - TikTok ViewBot
+# ============================================================================
+# 
+# Formato: http://usuario:contraseña@ip:puerto
+# Un proxy por línea
+# 
+# Puedes obtener proxies de:
+# - Webshare.io (https://www.webshare.io/)
+# - BrightData
+# - Smartproxy
+# - Proxyrack
+# 
+# IMPORTANTE: Renombra este archivo a "proxies.txt" y reemplaza con tus credenciales reales
+#
+# ============================================================================
+
+# Ejemplos de formato (REEMPLAZAR CON TUS PROXIES REALES)
+
+# United States
+http://usuario:contraseña@192.168.1.100:8080
+
+# United Kingdom
+http://usuario:contraseña@192.168.1.101:8080
+
+# Canada
+http://usuario:contraseña@192.168.1.102:8080
+
+# Germany
+http://usuario:contraseña@192.168.1.103:8080
+
+# France
+http://usuario:contraseña@192.168.1.104:8080
